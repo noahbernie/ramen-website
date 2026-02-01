@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🍜 Ramen Paradise</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #ff6b6b, #ffa726);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            text-align: center;
+            padding: 40px 0;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            color: #d32f2f;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .subtitle {
+            font-size: 1.5rem;
+            color: #666;
+            font-style: italic;
+        }
+        
+        .ramen-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 40px 0;
+        }
+        
+        .ramen-card {
+            background: white;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .ramen-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+        }
+        
+        .ramen-card h3 {
+            color: #d32f2f;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            border-bottom: 3px solid #ff6b6b;
+            padding-bottom: 10px;
+        }
+        
+        .ramen-card p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #555;
+        }
+        
+        .fun-facts {
+            background: rgba(255,255,255,0.95);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        
+        .fun-facts h2 {
+            color: #d32f2f;
+            font-size: 2.5rem;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        .facts-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .fact {
+            background: linear-gradient(45deg, #ff6b6b, #ffa726);
+            color: white;
+            padding: 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(255,255,255,0.9);
+            border-radius: 20px;
+            margin-top: 40px;
+        }
+        
+        .emoji {
+            font-size: 2rem;
+            display: inline-block;
+            margin: 0 10px;
+        }
+        
+        @media (max-width: 768px) {
+            h1 { font-size: 2.5rem; }
+            .subtitle { font-size: 1.2rem; }
+            .container { padding: 15px; }
+            .ramen-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍜 Ramen Paradise 🍜</h1>
+            <p class="subtitle">Slurp your way to happiness!</p>
+        </header>
+        
+        <div class="ramen-grid">
+            <div class="ramen-card">
+                <h3>🍜 Tonkotsu Ramen</h3>
+                <p>Rich, creamy pork bone broth that's been simmered for hours. This Kyushu classic features a thick, milky white soup that's absolutely divine. Topped with tender chashu pork, green onions, and soft-boiled eggs. The ultimate comfort food!</p>
+            </div>
+            
+            <div class="ramen-card">
+                <h3>🍃 Shio Ramen</h3>
+                <p>Light and clear salt-based broth that lets the pure flavors shine through. Often considered the most refined style of ramen. Delicate yet satisfying, usually topped with seafood, vegetables, and a perfectly seasoned soft egg.</p>
+            </div>
+            
+            <div class="ramen-card">
+                <h3>🥢 Shoyu Ramen</h3>
+                <p>The classic soy sauce based ramen from Tokyo. Clear brown broth with complex umami flavors. Traditional toppings include bamboo shoots, nori seaweed, green onions, and sliced pork. The OG of ramen styles!</p>
+            </div>
+            
+            <div class="ramen-card">
+                <h3>🌶️ Miso Ramen</h3>
+                <p>Hearty and robust with fermented soybean paste. Originated in Hokkaido and perfect for cold weather. Rich, thick broth often topped with corn, butter, ground pork, and bean sprouts. Bold flavors that warm your soul!</p>
+            </div>
+            
+            <div class="ramen-card">
+                <h3>🔥 Tsukemen</h3>
+                <p>Dipping ramen where thick noodles are served separately from concentrated broth. You dip the noodles into the rich, intense soup. Often features ultra-thick, chewy noodles and bold flavors. A totally different ramen experience!</p>
+            </div>
+            
+            <div class="ramen-card">
+                <h3>🍅 Mazesoba</h3>
+                <p>Brothless "mixed noodles" style where thick noodles are tossed with rich sauce and toppings. Often includes egg yolk, cheese, vegetables, and meat. Mix it all up for an explosion of flavors and textures!</p>
+            </div>
+        </div>
+        
+        <div class="fun-facts">
+            <h2>🎉 Amazing Ramen Facts!</h2>
+            <div class="facts-grid">
+                <div class="fact">
+                    <span class="emoji">📈</span><br>
+                    Over 24 billion servings of instant ramen are consumed worldwide every year!
+                </div>
+                <div class="fact">
+                    <span class="emoji">🏆</span><br>
+                    The most expensive bowl of ramen costs $200 and includes rare ingredients like truffle!
+                </div>
+                <div class="fact">
+                    <span class="emoji">⏰</span><br>
+                    Traditional tonkotsu broth takes 12-20 hours of continuous simmering!
+                </div>
+                <div class="fact">
+                    <span class="emoji">🌍</span><br>
+                    There are over 50,000 ramen shops in Japan alone!
+                </div>
+                <div class="fact">
+                    <span class="emoji">🍜</span><br>
+                    Slurping is encouraged! It cools the noodles and enhances the flavors!
+                </div>
+                <div class="fact">
+                    <span class="emoji">🥇</span><br>
+                    The word "ramen" comes from the Chinese "lamian" meaning hand-pulled noodles!
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <h2>🍜✨ Life is like ramen - it's all about the perfect balance! ✨🍜</h2>
+            <p style="margin-top: 20px; font-size: 1.2rem; color: #666;">
+                Made with ❤️ for ramen lovers everywhere
+            </p>
+        </footer>
+    </div>
+</body>
+</html>
